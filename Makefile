@@ -1,2 +1,2 @@
 make run:
-	python run_api.py
+	mvn spring-boot:run
