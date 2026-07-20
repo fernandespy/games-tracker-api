@@ -1,4 +1,4 @@
-package com.example.gametracker;
+package com.games.gametracker;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;

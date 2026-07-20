@@ -10,7 +10,7 @@
         <relativePath/>
     </parent>
 
-    <groupId>com.example</groupId>
+    <groupId>com.games</groupId>
     <artifactId>games-tracker-api</artifactId>
     <version>1.0.0</version>
     <name>games-tracker-api</name>

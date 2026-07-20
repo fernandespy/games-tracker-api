@@ -1,4 +1,4 @@
-package com.example.gametracker.model;
+package com.games.gametracker.model;
 
 public class Game {
     private int id;

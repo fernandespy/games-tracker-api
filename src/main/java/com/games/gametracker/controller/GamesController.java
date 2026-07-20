@@ -1,4 +1,4 @@
-package com.example.gametracker.controller;
+package com.games.gametracker.controller;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -11,7 +11,7 @@ import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
-import com.example.gametracker.model.Game;
+import com.games.gametracker.model.Game;
 
 @RestController
 @RequestMapping("/api/v1/games-tracker")

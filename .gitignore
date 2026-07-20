@@ -44,6 +44,40 @@ htmlcov/
 # Environment variables
 .env
 .env.*
+application-local.properties
+application-local.yml
+application-dev.properties
+application-dev.yml
+
+# Java / Maven / Spring Boot
+target/
+build/
+out/
+*.class
+*.jar
+*.war
+*.ear
+*.iml
+application-local.properties
+application-local.yml
+application-dev.properties
+application-dev.yml
+
+# Java / Maven / Spring Boot
+target/
+build/
+out/
+*.class
+*.jar
+*.war
+*.ear
+*.iml
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
 
 # MacOS
 .DS_Store
